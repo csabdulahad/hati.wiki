@@ -25,7 +25,7 @@ Hati heavily relies on apache's dot htaccess file to resolve its loader dependen
 
 For having a clear understanding of the directry structure, let's have a look at the following diagram.
 
-![Hati typical dir structure](https://abdulahad.net/image/hati_pro_struct.png)
+![hati typcial project structure](https://user-images.githubusercontent.com/19422792/160303321-fb0fcd1d-59bf-474f-b909-589bf110b9eb.png)
 
 Here, the hati folder can be placed anywhere within project directory, but it must be pointed correctly in the .htaccess file. The .htaccess file must be put inside the project root directory as shown in the figure above.
 
